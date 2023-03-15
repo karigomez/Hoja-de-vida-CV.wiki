@@ -1,2 +1,3 @@
 Welcome to the Hoja-de-vida-CV wiki!
-https://www.overleaf.com/project/63e3cb99d4e894c75838c766
+
+[Karina_G_mez_D_az_CV.pdf](https://github.com/karigomez/Hoja-de-vida-CV/files/10982325/Karina_G_mez_D_az_CV.pdf)
